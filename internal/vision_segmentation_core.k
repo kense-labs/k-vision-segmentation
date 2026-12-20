@@ -1,4 +1,4 @@
-namespace core;
+namespace vision_segmentation_core;
 
 import std;
 

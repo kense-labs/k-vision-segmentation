@@ -1,6 +1,6 @@
 package {
     name = "vision_segmentation"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1792 K 图像区域分割 (科学计算与智能 / 视觉计算)"

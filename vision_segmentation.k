@@ -1,7 +1,7 @@
 namespace vision_segmentation;
 
 import std;
-import .internal.core;
+import .internal.vision_segmentation_core;
 
 struct RegionMap {
     ok:           bool    = false,
@@ -44,7 +44,7 @@ fn label_regions(mask: const i64[:], w: i64, h: i64) -> RegionMap {
             for k in 0..4 {
                 let nr = cr + drs[k];
                 let nc = cc + dcs[k];
-                if core::in_bounds(nr, nc, h, w) {
+                if vision_segmentation_core::in_bounds(nr, nc, h, w) {
                     let ni = nr * w + nc;
                     if mask[ni] != 0 && out.labels[ni] == 0 {
                         out.labels[ni] = cid;
